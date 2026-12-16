@@ -1,73 +1,59 @@
-# Expedito-jefferson
+Olá! Eu sou Expedito Jefferson 
 
- 
-Olá! Eu sou Jefferson 
+  Estudante de Informática
+  Desenvolvedor em formação
+  Interessado em Engenharia de Software, Desenvolvimento Web e Tecnologia.
 
- Estudante de Informática  
- Desenvolvedor em formação  
- Interessado em Engenharia de Software, Desenvolvimento Web e Tecnologia.
+Sou estudante do curso técnico de Informática e venho desenvolvendo minhas habilidades na construção de aplicações web e sistemas.
 
- Sobre mim
+Gosto de aprender novas tecnologias, resolver problemas e transformar ideias em soluções práticas.
 
-Sou estudante do curso técnico de Informática e estou desenvolvendo minhas habilidades em programação, desenvolvimento de sistemas e tecnologia.
+Meu objetivo é continuar evoluindo como desenvolvedor e construir projetos que gerem impacto real.
 
-Gosto de aprender coisas novas, resolver problemas e transformar ideias em projetos.
 
- Tecnologias e ferramentas
 
-- Git e GitHub
+  Tecnologias e ferramentas
+
+Frontend
+
 - HTML
 - CSS
 - JavaScript
-- Banco de dados
-- Desenvolvimento de sistemas
+- React
+- TypeScript
+- Tailwind CSS
 
- Projetos
+Backend e banco de dados
 
- Patinhas
-Plataforma voltada à adoção animal, doações e apoio a organizações de proteção animal. Projeto em desenvolvimento.
+- Supabase
+- PostgreSQL
 
-# 🐾 Patinhas — Plataforma Full-Stack de Gestão e Adoção Animal
+Ferramentas
 
-Aplicação web completa desenvolvida para modernizar a operação de uma ONG de proteção animal em **Araripe - CE**, conectando adotantes, doadores e voluntários à diretoria através de um fluxo seguro, auditável e com **custo zero de infraestrutura**.
+- Git
+- GitHub
+- Vite
 
-  **Acesse em produção:** [patinhas-ong-01.vercel.app](https://patinhas-ong-01.vercel.app)
 
----
 
-##  Problema Resolvido & Regras de Negócio
-ONGs locais costumam perder adoções e transparência financeira por dependerem de planilhas manuais e redes sociais descentralizadas. O sistema resolve isso com regras reais de produção:
-- **Trava Antifraude em Doações:** Doações via Pix nascem como `aguardando_confirmacao` e só entram nos indicadores públicos após conferência manual e aprovação no painel administrativo.
-- **Fluxo de Adoção Responsável:** Aprovar uma solicitação inicia a triagem presencial sem marcar o animal como adotado prematuramente.
-- **Auditoria e Controle de Acesso (RBAC):** Novos cadastros nascem como usuários comuns (`user`); apenas administradores existentes promovem outros gestores, com histórico gravado em tabela de auditoria.
-- **Conformidade com a LGPD:** Dados pessoais e comprovantes ficam isolados em buckets privados e protegidos por políticas de banco.
+  Projetos
 
----
+🐾 Patinhas — Plataforma Full-Stack de Gestão e Adoção Animal
 
-##  Stack & Decisões de Arquitetura
-- **Frontend:** React 18, TypeScript, Vite e Tailwind CSS (SPA responsiva *mobile-first*).
-- **Backend & Banco de Dados (BaaS / Serverless):** Supabase com **PostgreSQL**, utilizando **Views SQL** para consolidação performática de métricas em tempo real.
-- **Autenticação & Segurança:** Supabase Auth (**JWT**), **Row Level Security (RLS)** aplicado em todas as tabelas e variáveis de ambiente isoladas.
-- **Storage:** Gerenciamento separado de buckets públicos (fotos de animais/campanhas) e privados (comprovantes financeiros).
-- **CI/CD & Hospedagem:** GitHub + Vercel com build automatizado e SSL.
+Plataforma web desenvolvida para modernizar a gestão de uma ONG de proteção animal em Araripe-CE.
 
----
+O sistema conecta adotantes, doadores e voluntários, centralizando processos de adoção, gerenciamento de animais e controle de doações.
 
-## 📂 Estrutura Principal
-```text
-src/
- ├── components/   # Componentes reutilizáveis, layouts públicos e painéis
- ├── contexts/     # Gerenciamento de sessão, perfil e permissões (AuthContext)
- ├── hooks/        # Hooks customizados para consumo seguro de dados
- ├── lib/          # Cliente Supabase, tratamento de erros e validações
- └── pages/        # Rotas públicas, Área do Usuário (/minha-area) e Painel Admin (/admin)
-supabase/          # Migrations SQL, Views e políticas RLS
-```
+Principais funcionalidades:
 
----
+- Sistema de autenticação de usuários.
+- Gerenciamento de animais e solicitações de adoção.
+- Controle e validação de doações.
+- Painel administrativo.
+- Controle de permissões e políticas de segurança (RLS).
+- Armazenamento de imagens e documentos.
 
-    Autor
-Desenvolvido por **Expedito Jefferson** —
+Tecnologias: React, TypeScript, Vite, Tailwind CSS, Supabase e PostgreSQL.
 
 FOTOS :
 <img width="1846" height="947" alt="image" src="https://github.com/user-attachments/assets/16806a73-bdfb-45db-8c17-17d5bf557168" />
@@ -75,22 +61,29 @@ FOTOS :
 <img width="607" height="727" alt="image" src="https://github.com/user-attachments/assets/6f360024-507a-45e6-9d2d-64585dae8b3e" />
 
 
+🔗 Acesse o projeto: https://patinhas-ong-01.vercel.app
 
+  EduLoc — Sistema de Gerenciamento Acadêmico
 
+Sistema acadêmico desenvolvido em equipe para gerenciamento e reserva de equipamentos escolares.
 
+O projeto tem como objetivo facilitar a organização e o controle dos recursos disponíveis no ambiente escolar.
 
-
-
-
- EduLoc
-Sistema acadêmico de gerenciamento e reserva de equipamentos escolares, desenvolvido em equipe.
+Objetivo: aplicar conhecimentos de programação e desenvolvimento de sistemas na construção de uma solução prática.
 
  Objetivos
 
 - Evoluir minhas habilidades em programação.
 - Aprimorar meus conhecimentos em desenvolvimento de software.
-- Construir projetos que resolvam problemas reais.
-- Ingressar na área de tecnologia.
+- Construir aplicações que resolvam problemas reais.
+- Aprender novas tecnologias e boas práticas.
+- Ingressar profissionalmente na área de tecnologia.
+
+  Sempre aprendendo
+
+Acredito que cada projeto é uma oportunidade de aprender, experimentar e evoluir como desenvolvedor.
+
+Sempre aprendendo e construindo algo novo! 
 
 
- Sempre aprendendo e construindo algo novo.
+Desenvolvido por Expedito Jefferson.

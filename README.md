@@ -48,13 +48,13 @@ Um assistente pessoal inteligente inspirado no J.A.R.V.I.S., equipado com interf
 
 
 
-##  Principais Funcionalidades
+ Principais Funcionalidades
 
-* ** HUD Interativa & Telemetria em Tempo Real:** Interface visual com monitoramento contínuo de CPU, Memória RAM, Disco, Bateria e Clima local, acompanhada de um *Arc Reactor* dinâmico que reage aos estados do sistema (`Standby`, `Ouvindo`, `Processando`).
-* ** Interação Multimodal (Voz & Texto):** Suporte a ativação por palavra-chave (*wake word* `"Jarvis"`), modo de escuta contínua e entrada híbrida por comandos de texto ou voz com resposta falada neural.
-* ** Integração Inteligente com Gmail (OAuth 2.0):** Leitura, filtragem por assunto (vagas de emprego, cursos, notificações) e resumos em linguagem natural utilizando a API oficial do Google com autenticação segura e renovação automática de tokens.
-* ** Cérebro Flexível via OpenRouter / Gemini:** Arquitetura desacoplada que permite alternar dinamicamente entre modelos de linguagem (como Google Gemini Flash e Gemma) através de variáveis de ambiente.
-* ** Automação de Sistema & Workspace:** Painel de comando unificado para organizar arquivos no Windows e acionar fluxos de desenvolvimento assistido por IA.
+•  HUD Mark VIII & Telemetria em Tempo Real: Interface gráfica futurista com monitoramento contínuo de CPU, Memória RAM, Disco, Bateria e Clima local, acompanhada de um Arc Reactor dinâmico que reage visualmente aos estados do sistema (Standby, Ouvindo, Processando).
+•  Interação Multimodal (Voz & Texto): Suporte a ativação por palavra-chave (wake word "Jarvis"), modo de escuta contínua e entrada híbrida por comandos de voz ou texto via Gemini Live / OpenRouter, com resposta falada em português usando voz neural (Antonio Neural).
+•  Protocolos Rápidos de Rotina: Atalhos integrados na HUD para executar comandos instantâneos como Resumo do Dia, Ler E-mails, Notícias e Status do Sistema.
+•  Gestão Inteligente do Gmail (OAuth 2.0): Leitura, busca, filtragem por assunto (vagas de emprego, cursos e notificações) e resumos em linguagem natural utilizando a API oficial do Google com autenticação segura e renovação automática de tokens.
+•  Automação de Projetos & Workspace no Windows: Painel de comando integrado para acionar o Aider (desenvolvimento contínuo de sites e código assistido por IA) e o Open Interpreter (organização inteligente de arquivos e pastas no sistema).
 
 ---
 

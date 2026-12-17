@@ -97,8 +97,8 @@ meu_jarvis-IA/
 Clone o repositório e instale as dependências:
 
 ```bash
-git clone https://github.com[NOME-DO-SEU-REPOSITORIO].git
-cd [NOME-DO-SEU-REPOSITORIO]
+git clone https://github.com
+cd jarvis-hud
 pip install -r requirements.txt
 ```
 

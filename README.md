@@ -44,7 +44,7 @@ Ferramentas
 
 Um assistente pessoal inteligente inspirado no J.A.R.V.I.S., equipado com interface gráfica futurista (**HUD Mark VIII**), reconhecimento e síntese de voz, telemetria de hardware em tempo real, integração segura com o Gmail via OAuth 2.0 e automação local no Windows.
 
-> 📸 **[Adicione aqui o print da sua tela: `![Preview da HUD](assets/hud-preview.png)`]**
+> <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/16062cc3-0d72-4f66-b66c-e20fd2a30021" />
 
 
 
@@ -133,7 +133,7 @@ python [nome_do_arquivo_hud.py]
 
 Desenvolvido por **Expedito Jefferson** — [GitHub](https://github.com)
 
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/16062cc3-0d72-4f66-b66c-e20fd2a30021" />
+
 <img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/acf0a4dd-bcdb-4f6f-9c10-124cb85c5d4b" />
 
 

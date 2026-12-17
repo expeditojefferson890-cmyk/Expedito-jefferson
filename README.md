@@ -35,6 +35,107 @@ Ferramentas
 - Vite
 
 
+  #  J.A.R.V.I.S. // HUD Mark VIII — Assistente Pessoal Multimodal
+
+![Python](https://shields.io)
+![OpenRouter](https://shields.io)
+![Gmail API](https://shields.io)
+![Platform](https://shields.io)
+
+Um assistente pessoal inteligente inspirado no J.A.R.V.I.S., equipado com interface gráfica futurista (**HUD Mark VIII**), reconhecimento e síntese de voz, telemetria de hardware em tempo real, integração segura com o Gmail via OAuth 2.0 e automação local no Windows.
+
+> 📸 **[Adicione aqui o print da sua tela: `![Preview da HUD](assets/hud-preview.png)`]**
+
+
+
+##  Principais Funcionalidades
+
+* ** HUD Interativa & Telemetria em Tempo Real:** Interface visual com monitoramento contínuo de CPU, Memória RAM, Disco, Bateria e Clima local, acompanhada de um *Arc Reactor* dinâmico que reage aos estados do sistema (`Standby`, `Ouvindo`, `Processando`).
+* ** Interação Multimodal (Voz & Texto):** Suporte a ativação por palavra-chave (*wake word* `"Jarvis"`), modo de escuta contínua e entrada híbrida por comandos de texto ou voz com resposta falada neural.
+* ** Integração Inteligente com Gmail (OAuth 2.0):** Leitura, filtragem por assunto (vagas de emprego, cursos, notificações) e resumos em linguagem natural utilizando a API oficial do Google com autenticação segura e renovação automática de tokens.
+* ** Cérebro Flexível via OpenRouter / Gemini:** Arquitetura desacoplada que permite alternar dinamicamente entre modelos de linguagem (como Google Gemini Flash e Gemma) através de variáveis de ambiente.
+* ** Automação de Sistema & Workspace:** Painel de comando unificado para organizar arquivos no Windows e acionar fluxos de desenvolvimento assistido por IA.
+
+---
+
+##  Arquitetura do Projeto
+
+```text
+meu_jarvis-IA/
+├── meu_projeto_ia/          # Módulo de desenvolvimento e automação de projetos (Aider)
+├── meu_projeto_ia 02/       # Módulo de comunicação e integração com Gmail API
+│   ├── autorizar_gmail.py   # Fluxo de autenticação inicial OAuth 2.0
+│   ├── ler_emails.py        # Camada de acesso e filtragem via Gmail API
+│   └── assistente_email.py  # Processamento de linguagem natural sobre e-mails
+├── hud/                     # Interface gráfica Mark VIII e telemetria
+├── tests/                   # Suíte de testes unitários (28+ testes automatizados)
+├── .env.example             # Modelo de variáveis de ambiente
+├── .gitignore               # Proteção contra vazamento de credenciais e tokens
+└── requirements.txt         # Dependências do projeto
+```
+
+---
+
+##  Tecnologias Utilizadas
+
+* **Linguagem:** Python 3
+* **Inteligência Artificial & LLM:** OpenRouter API, Google Gemini / Gemma, LiteLLM
+* **APIs & Autenticação:** Google Gmail API (`google-api-python-client`, `google-auth-oauthlib`), OAuth 2.0
+* **Áudio & Voz:** Reconhecimento de fala (STT) e Síntese de Voz Neural (TTS)
+* **Sistema & Testes:** `psutil` (Telemetria), `unittest` / `pytest` (Mocking de serviços em memória)
+
+---
+
+##  Como Executar o Projeto
+
+### 1. Pré-requisitos
+* Python 3.10 ou superior instalado no Windows.
+* Uma chave de API gratuita do [OpenRouter](https://openrouter.ai).
+* Um projeto configurado no [Google Cloud Console](https://google.com) com a **Gmail API** ativada e credenciais OAuth 2.0 (`Desktop App`).
+
+### 2. Instalação
+Clone o repositório e instale as dependências:
+
+```bash
+git clone https://github.com[NOME-DO-SEU-REPOSITORIO].git
+cd [NOME-DO-SEU-REPOSITORIO]
+pip install -r requirements.txt
+```
+
+### 3. Configuração de Variáveis e Credenciais
+1. Configure sua chave do OpenRouter nas variáveis de ambiente do sistema (ou em um arquivo `.env` baseado no `.env.example`):
+   ```bash
+   setx OPENROUTER_API_KEY "sua_chave_aqui"
+   ```
+2. Coloque o arquivo `credentials.json` baixado do Google Cloud dentro da pasta `meu_projeto_ia 02/`.
+3. Execute o script de autorização uma única vez para gerar o `token.json`:
+   ```bash
+   python "meu_projeto_ia 02/autorizar_gmail.py"
+   ```
+
+### 4. Iniciando o Assistente
+Execute o painel principal ou a interface HUD:
+```bash
+python [nome_do_arquivo_hud.py]
+```
+
+
+
+##  Segurança e Boas Práticas
+
+* **Zero Credenciais no Repositório:** Os arquivos `credentials.json`, `token.json` e `.env` são estritamente ignorados pelo `.gitignore`.
+* **Princípio do Menor Privilégio:** A migração de IMAP/Senha de Aplicativo para OAuth 2.0 garante acesso revogável, escopos granulares e renovação automática sem exposição de senhas.
+* **Testes Isolados:** A bateria de testes utiliza serviços simulados (*mocks* em memória), permitindo validar filtros, decodificação de mensagens e tratamento de erros sem realizar chamadas reais à API durante o desenvolvimento.
+
+
+
+##  Autor
+
+Desenvolvido por **Expedito Jefferson** — [GitHub](https://github.com)
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/16062cc3-0d72-4f66-b66c-e20fd2a30021" />
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/acf0a4dd-bcdb-4f6f-9c10-124cb85c5d4b" />
+
 
   Projetos
 

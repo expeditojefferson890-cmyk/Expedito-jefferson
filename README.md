@@ -180,6 +180,8 @@ Marketplace completo desenvolvido com foco em comércio regional, arquitetura mu
 💡 Sobre o Catálogo ao Vivo (Zero Dados Fictícios):
 Esta plataforma opera em ambiente real de produção (sem produtos simulados ou dados hardcoded). Por ainda não possuir lojistas comerciais ativos cadastrados, a vitrine inicia limpa.
 Quer testar na prática? Crie uma conta gratuita, solicite a abertura de uma loja em "Quero vender na Praça" (ou teste o fluxo de compra, carrinho, cálculo oficial de CEP e checkout via Pix).
+<img width="1845" height="762" alt="image" src="https://github.com/user-attachments/assets/4a077e11-4b51-4042-a73b-26f447c60b10" />
+
 
 
   EduLoc — Sistema de Gerenciamento Acadêmico

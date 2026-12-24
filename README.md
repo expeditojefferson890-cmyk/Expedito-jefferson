@@ -164,6 +164,20 @@ FOTOS :
 
 🔗 Acesse o projeto: https://patinhas-ong-01.vercel.app
 
+
+## 🚀 Projeto em Destaque
+
+### 🛒 Praça Marketplace — Plataforma Multi-Lojista Regional
+Marketplace completo desenvolvido com foco em comércio regional, arquitetura multi-tenant, controle de acesso hierárquico e segurança aplicada diretamente no banco de dados.
+
+- **Demonstração ao vivo:** [Acessar Praça Marketplace](lojas-orpin.vercel.app)
+- **Tecnologias:** React, TypeScript, Tailwind CSS, Vite, Supabase (PostgreSQL, Auth, Storage, RPCs e RLS) e Deploy contínuo na Vercel.
+- **Principais Funcionalidades & Arquitetura:**
+  - **Governança e Hierarquia (RBAC):** Separação real de permissões entre **Admin Master** (auditoria e aprovação de novas lojas), **Dono da Loja** (gestão de catálogo, estoque e equipe), **Gerente** e **Cliente**, blindada via Row Level Security (RLS) e triggers no PostgreSQL.
+  - **Integridade de Dados & Segurança:** Autenticação com verificação por código (OTP), validação matemática de CPF/CNPJ, consulta oficial de CEP para cálculo de frete no servidor, bloqueio contra escalada de privilégios e conformidade com LGPD (exclusão completa de conta).
+  - **Fluxo Comercial & Mídia:** Cadastro de produtos com upload de imagens em nuvem (Supabase Storage), controle de estoque por variações, avaliações exclusivas de compra verificada e checkout via Pix Direto.
+]
+
   EduLoc — Sistema de Gerenciamento Acadêmico
 
 Sistema acadêmico desenvolvido em equipe para gerenciamento e reserva de equipamentos escolares.

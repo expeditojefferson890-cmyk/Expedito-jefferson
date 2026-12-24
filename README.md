@@ -177,6 +177,10 @@ Marketplace completo desenvolvido com foco em comércio regional, arquitetura mu
   - **Integridade de Dados & Segurança:** Autenticação com verificação por código (OTP), validação matemática de CPF/CNPJ, consulta oficial de CEP para cálculo de frete no servidor, bloqueio contra escalada de privilégios e conformidade com LGPD (exclusão completa de conta).
   - **Fluxo Comercial & Mídia:** Cadastro de produtos com upload de imagens em nuvem (Supabase Storage), controle de estoque por variações, avaliações exclusivas de compra verificada e checkout via Pix Direto.
 ]
+💡 Sobre o Catálogo ao Vivo (Zero Dados Fictícios):
+Esta plataforma opera em ambiente real de produção (sem produtos simulados ou dados hardcoded). Por ainda não possuir lojistas comerciais ativos cadastrados, a vitrine inicia limpa.
+Quer testar na prática? Crie uma conta gratuita, solicite a abertura de uma loja em "Quero vender na Praça" (ou teste o fluxo de compra, carrinho, cálculo oficial de CEP e checkout via Pix).
+
 
   EduLoc — Sistema de Gerenciamento Acadêmico
 

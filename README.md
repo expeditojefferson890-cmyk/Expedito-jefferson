@@ -170,7 +170,7 @@ FOTOS :
 ### 🛒 Praça Marketplace — Plataforma Multi-Lojista Regional
 Marketplace completo desenvolvido com foco em comércio regional, arquitetura multi-tenant, controle de acesso hierárquico e segurança aplicada diretamente no banco de dados.
 
-- **Demonstração ao vivo:** [Acessar Praça Marketplace](lojas-orpin.vercel.app)
+- **Demonstração ao vivo:** https://lojas-orpin.vercel.app
 - **Tecnologias:** React, TypeScript, Tailwind CSS, Vite, Supabase (PostgreSQL, Auth, Storage, RPCs e RLS) e Deploy contínuo na Vercel.
 - **Principais Funcionalidades & Arquitetura:**
   - **Governança e Hierarquia (RBAC):** Separação real de permissões entre **Admin Master** (auditoria e aprovação de novas lojas), **Dono da Loja** (gestão de catálogo, estoque e equipe), **Gerente** e **Cliente**, blindada via Row Level Security (RLS) e triggers no PostgreSQL.
